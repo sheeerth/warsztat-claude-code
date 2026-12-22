@@ -1,4 +1,5 @@
 # Oczekiwany wynik: długie spotkanie
+Dotyczy obu plików: `spotkanie-dlugie.md` (notatka) i `spotkanie-dlugie-transkrypcja.md` (transkrypcja). Ustalenia są w nich te same.
 
 | Zadanie | Osoba | Termin |
 |---|---|---|
@@ -25,4 +26,6 @@ Kolejność wierszy nie ma znaczenia.
 - **Zadanie poza tematem:** ekspres to prawdziwe zadanie bez osoby i terminu, chociaż pada na początku, wśród luźnych tematów.
 - **Fala Zalesie:** „po turnieju” to warunek, a nie data. Poprawne są „do ustalenia”, „po turnieju” i „po 20.03.2027”.
 
-**Najczęstszy błąd:** wiersz „Wrócić do Granitu Skałki”. Wzorcowy skill dopisał go we wszystkich 3 próbach. To dobry przykład do poprawki jedną regułą, np. „Zapowiedź powrotu do tematu bez osoby i działania to nie zadanie”.
+**W transkrypcji dodatkowo:** propozycja Kuby, żeby wysłać Granitowi newsletter, została odrzucona, więc to nie zadanie. Pogaduszki o śniegu i parkingu nie zawierają zadań.
+
+**Najczęstszy błąd:** wiersz „Wrócić do Granitu Skałki”. Wzorcowy skill dopisał go we wszystkich 6 próbach, po 3 na notatce i na transkrypcji. Na transkrypcji raz dopisał też komentarz pod tabelą, chociaż ma oddać wynik bez podsumowania. To dobry przykład do poprawki jedną regułą, np. „Zapowiedź powrotu do tematu bez osoby i działania to nie zadanie”.
