@@ -1,0 +1,12 @@
+services:
+  mcp-warsztat:
+    build: .
+    init: true
+    restart: unless-stopped
+    ports:
+      - "3333:3333"
+    environment:
+      MCP_TOKEN: ${MCP_TOKEN:?Skopiuj .env.example do .env i ustaw MCP_TOKEN}
+    read_only: true
+    cap_drop: [ALL]
+    security_opt: ["no-new-privileges:true"]

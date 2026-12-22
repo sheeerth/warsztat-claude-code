@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="pl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Tablica warsztatu</title>
+<style>
+body{margin:0;background:#14261E;color:#F3F5EF;font:22px/1.4 system-ui,sans-serif;padding:48px}
+h1{font-size:56px;margin:0 0 8px}p{color:#B9CCC1;margin:0 0 32px}
+table{width:100%;border-collapse:collapse}th{text-align:left;color:#FF9A6B;font-weight:600}
+th,td{padding:14px 12px;border-bottom:1px solid #3B5146;overflow-wrap:anywhere}
+.zrobione td{color:#93B3A1;text-decoration:line-through}.brak{color:#FF9A6B}
+</style></head><body>
+<h1>Tablica warsztatu</h1><p id="stan" aria-live="polite">Łączę…</p>
+<table><thead><tr><th>Nr</th><th>Zadanie</th><th>Osoba</th><th>Termin</th><th>Dodał(a)</th></tr></thead><tbody id="t"></tbody></table>
+<script>
+async function odswiez(){
+  try{
+    const z=await (await fetch("/api/zadania")).json();
+    document.getElementById("stan").textContent=z.length?`Zadań: ${z.length}, zrobionych: ${z.filter(x=>x.zrobione).length}`:"Pusto. Czekam na pierwsze zadanie z Claude Code.";
+    document.getElementById("t").replaceChildren(...z.slice().reverse().map(x=>{
+      const tr=document.createElement("tr");if(x.zrobione)tr.className="zrobione";
+      for(const w of [x.id,x.zadanie,x.osoba,x.termin,x.autor]){const td=document.createElement("td");td.textContent=w;if(w==="do ustalenia")td.className="brak";tr.append(td)}
+      return tr}));
+  }catch{document.getElementById("stan").textContent="Brak połączenia z serwerem"}
+}
+odswiez();setInterval(odswiez,2000);
+</script></body></html>
