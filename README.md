@@ -1,19 +1,24 @@
 # Warsztat Claude Code: materiały dla uczestników
 
-Na warsztacie budujemy skill dla Claude Code, który zamienia notatkę ze spotkania na listę zadań, decyzji i otwartych pytań.
-
-## Od czego zacząć
-1. **[Instalacja](uczestnicy/instalacja.md)** – zrób część „Dzień wcześniej” przed warsztatem.
-2. **[Ściąga](uczestnicy/sciaga.md)** – terminal, Git i Claude Code na jednej stronie.
-3. **[Projekt skilla](uczestnicy/projekt-skilla.md)** – karta do wypełnienia przed budową.
-4. **[Karta oceny](uczestnicy/karta-oceny.md)** – sprawdź nią swój skill.
-5. **[Notatki](uczestnicy/notatki/)** – notatki testowe dla skilla.
+Na warsztacie budujemy skill dla Claude Code, który zamienia notatkę ze spotkania na listę zadań.
 
 ## Pobranie materiałów
 
     gh repo clone sheeerth/warsztat-claude-code
 
-Firmy, osoby i zdarzenia w notatkach są zmyślone.
+Albo zielony przycisk **Code → Download ZIP**.
+
+## Od czego zacząć
+Wszystko jest w folderze [`1-start/`](1-start/):
+1. **[Instalacja](1-start/instalacja.md)** – zrób ją **przed** warsztatem.
+2. **[Ściąga](1-start/sciaga.md)** – prompty, terminal, Git i Claude Code.
+3. **[Ćwiczenia](1-start/cwiczenia.md)** i **[próby A–C](1-start/cwiczenie-proby.md)** – na warsztat.
+4. **[Projekt skilla](1-start/projekt-skilla.md)** i **[karta oceny](1-start/karta-oceny.md)**.
+5. **[Szablon wiki](1-start/szablon-wiki.md)** i **[zadanie na tydzień](1-start/zadanie-na-tydzien.md)**.
+
+Folder `1-start/warsztat` przenieś w całości do folderu domowego. W środku jest ukryty folder `.claude` z ustawieniami bezpieczeństwa. Na Macu pokazuje go Cmd+Shift+kropka.
+
+Kolejne notatki testowe dostaniesz w trakcie warsztatu. Firmy, osoby i zdarzenia w notatkach są zmyślone.
 
 ## Licencja
 [CC BY 4.0](LICENSE): możesz korzystać z materiałów i je przerabiać, jeśli podasz autora.
