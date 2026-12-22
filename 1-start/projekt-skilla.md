@@ -13,6 +13,11 @@ Wypełnij **przed** budową.
 10. **Przypadki testowe:** zwykły, z brakami, sprzeczny, pusty
 11. **Właściciel:** kto go utrzymuje?
 
+## Dobry opis skilla
+Mówi, co robi i kiedy go użyć.
+- **Źle:** „Pomaga z dokumentami.”
+- **Dobrze:** „Tworzy ofertę handlową z notatek po rozmowie. Użyj, gdy ktoś prosi o ofertę, wycenę lub propozycję współpracy.”
+
 ## Prompt na start
 > Pomóż mi zbudować skill dla tego projektu. Zapisz go w `.claude/skills/<nazwa>/SKILL.md`.
 > Zanim zaczniesz, zadaj mi pytania o wszystko, co jest niejasne. Oto mój projekt: [wklej punkty 1-8]
