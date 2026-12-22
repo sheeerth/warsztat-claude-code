@@ -33,6 +33,10 @@ Wybierz GitHub.com, HTTPS i logowanie przez przeglądarkę.
 
     curl -fsSL https://claude.ai/install.sh | bash
 
+Na końcu instalator może pokazać ostrzeżenie, że `~/.local/bin is not in your PATH`. Wtedy wpisz komendę, którą podaje:
+
+    echo 'export PATH="$HOME/.local/bin:$PATH"' >> ~/.zshrc && source ~/.zshrc
+
 **Windows (PowerShell, czyli wiersz zaczyna się od `PS`):**
 
     irm https://claude.ai/install.ps1 | iex
@@ -45,8 +49,8 @@ Instalator może przez chwilę nic nie pokazywać. Potem otwórz **nowe** okno i
     cd warsztat
     claude
 
-Zaloguj się i napisz: „Utwórz plik test.md z jednym zdaniem o mnie”. Jest plik? Gotowe.
+Zaloguj się. Claude zapyta, czy ufasz temu folderowi: potwierdź. Potem napisz: „Utwórz plik test.md z jednym zdaniem o mnie”. Claude poprosi o zgodę na utworzenie pliku: wybierz **Yes**. Jest plik? Gotowe.
 
 ## Gdy coś nie działa
-- **`claude` nie znaleziono:** otwórz nowe okno terminala. Dalej nic? https://code.claude.com/docs/en/troubleshoot-install
+- **`claude` nie znaleziono:** na Macu wpisz komendę z ostrzeżenia o PATH (punkt 4). Na Windowsie otwórz nowe okno terminala. Dalej nic? https://code.claude.com/docs/en/troubleshoot-install
 - **`irm` nie rozpoznano:** jesteś w CMD, otwórz PowerShell
