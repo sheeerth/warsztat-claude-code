@@ -18,6 +18,9 @@ Wszystko jest w folderze [`1-start/`](1-start/):
 
 Folder `1-start/warsztat` przenieś w całości do folderu domowego. W środku jest ukryty folder `.claude` z ustawieniami bezpieczeństwa. Na Macu pokazuje go Cmd+Shift+kropka.
 
+## Do ćwiczeń w domu
+[`1-start/warsztat/spotkanie-dlugie.md`](1-start/warsztat/spotkanie-dlugie.md) to długa notatka z marcowego spotkania, z kilkoma klubami, turniejem i zmianami ustaleń w trakcie. Zbuduj na niej swój skill albo sprawdź, czy już zbudowany daje sobie radę. Zanim uruchomisz Claude, sam wypisz zadania, żeby mieć z czym porównać wynik.
+
 Kolejne notatki testowe dostaniesz w trakcie warsztatu. Firmy, osoby i zdarzenia w notatkach są zmyślone.
 
 ## Licencja
