@@ -1,15 +1,14 @@
-# Warsztat Claude Code: materiały
+# Warsztat Claude Code: materiały prowadzącego
+**Nie wysyłaj tej paczki w całości.** Uczestnicy dostają foldery po kolei.
 
-**uczestnicy/** możesz wysłać lub wrzucić do repo:
-- `instalacja.md`: do zrobienia przed warsztatem i w bloku instalacji
-- `sciaga.md`: terminal, Git, Claude Code na jednej stronie
-- `projekt-skilla.md`: karta do wypełnienia przed budową
-- `karta-oceny.md`: ocena skilla
-- `notatki/`: cztery notatki testowe
+| Folder | Kiedy | Co jest w środku |
+|---|---|---|
+| `1-start/` | przed warsztatem | instalacja, ściąga, ćwiczenia, karty, folder `warsztat` z notatką 1 i ustawieniami bezpieczeństwa |
+| `2-testy-po-budowie/` | gdy skille są gotowe | notatki 2-4 |
+| `3-egzamin/` | na koniec | notatka 5 |
+| `prowadzacy/` | tylko Ty | scenariusz, oczekiwane wyniki, odpowiedzi, wzorcowy skill |
 
-**prowadzacy/** zostaw u siebie do końca ćwiczenia:
-- `oczekiwane-wyniki/`: wzorcowe odpowiedzi do notatek
-- `notatka-na-zadania/`: wzorcowy skill, na demo i na ratunek
+Zacznij od `prowadzacy/scenariusz-prowadzacego.md`.
 
-Notatkę 1 pokaż od razu. Notatki 2-4 rozdaj dopiero, gdy skille będą gotowe, bo zawierają pułapki.
+Folder `.claude` w `1-start/warsztat` jest ukryty na Macu (pokazuje go Cmd+Shift+kropka). Musi zostać razem z folderem.
 Firmy, osoby i zdarzenia w notatkach są zmyślone.
